@@ -15,7 +15,7 @@
 const STYLE = `
 @keyframes gk-shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-5px) rotate(-2deg)}45%{transform:translateX(4px) rotate(1.5deg)}70%{transform:translateX(-3px)}100%{transform:translateX(0)}}
 @keyframes gk-pop{0%{transform:scale(.96) translateY(6px);opacity:0}100%{transform:scale(1) translateY(0);opacity:1}}
-.gk-root{position:fixed;right:172px;bottom:118px;z-index:1200;
+.gk-root{position:fixed;right:172px;bottom:118px;z-index:900;
   font:13px/1.75 "Kaiti SC","STKaiti","KaiTi","FangSong","Songti SC","SimSun",serif;user-select:none}
 /* ── 小黑板（整体大小由设置里的缩放滑杆控制，transform 等比缩放） ── */
 .gk-stage{cursor:grab;filter:drop-shadow(0 4px 10px rgba(0,0,0,.35));transform-origin:bottom right}
@@ -36,13 +36,13 @@ const STYLE = `
    mini 模式生效，把会话列设为定位基准（三代壳层选择器与 dsh-kb 同源）。 */
 html[data-gk-mini] [data-pane="conversation"],html[data-gk-mini] [class*="centerCol"],
 html[data-gk-mini] .dshDesktopConversationSurface{position:relative}
-.gk-mini-slot{position:absolute;left:0;right:0;height:38px;z-index:1200;pointer-events:none}
+.gk-mini-slot{position:absolute;left:0;right:0;height:38px;z-index:900;pointer-events:none}
 .gk-mini-slot > *{pointer-events:auto}
 .gk-mini-slot.gk-mini-top{top:0}
 .gk-mini-slot.gk-mini-bottom{bottom:0}
 /* 兜底：宿主缺 react-dom.createPortal 时退回视口级 fixed 横条 */
 .gk-mini-root{position:fixed !important;left:0 !important;right:0 !important;bottom:auto !important;top:auto !important;
-  height:38px !important;z-index:1200}
+  height:38px !important;z-index:900}
 .gk-mini-root.gk-mini-top{top:0 !important}
 .gk-mini-root.gk-mini-bottom{bottom:0 !important}
 .gk-mini{display:flex;align-items:center;gap:8px;height:38px;box-sizing:border-box;padding:0 10px;
